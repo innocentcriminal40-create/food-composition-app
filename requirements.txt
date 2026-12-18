@@ -1,0 +1,17 @@
+# Pakistan Food Composition AI - Python dependencies
+# Tested with Python 3.12 (use Python 3.12 locally and on Render; see README).
+#
+# NOTE: OCR (rapidocr-onnxruntime) is deliberately NOT listed here. The official FAO PDF
+# appears to be a scanned book, so the index is built once on your own computer
+# (README, Part C) and uploaded with the project. Keeping OCR out of this file keeps the
+# Render build small and avoids OpenCV system-library problems on the server.
+
+streamlit==1.68.0
+groq==1.7.0
+faiss-cpu==1.16.1
+fastembed==0.10.0
+pymupdf==2.3
+langchain-text-splitters==1.2.0
+python-dotenv==1.2.4
+requests==2.34.2
+numpy==2.5.4
